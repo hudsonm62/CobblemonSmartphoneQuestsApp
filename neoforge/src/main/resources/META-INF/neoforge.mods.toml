@@ -30,7 +30,7 @@ side = "BOTH"
 [[dependencies.cobblemonsmartphonequestsapp]]
 modId = "cobblemon_smartphone"
 type = "required"
-versionRange = "[1.1.0,)"
+versionRange = "[2.6.0,)"
 ordering = "AFTER"
 side = "BOTH"
 

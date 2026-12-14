@@ -24,7 +24,7 @@
         "java": ">=21",
         "fabric-api": "*",
         "heracles": ">=2.0.0",
-        "cobblemon_smartphone": "*"
+        "cobblemon_smartphone": ">=2.6.0"
     },
     "suggests": {
         "cobblequestbridge": "*"
